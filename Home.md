@@ -1,1 +1,16 @@
 Dette er wiki-side for arbeidet med SOSI-vegkropp.
+
+# Om standardiseringsprosjektet
+## Hensikt og begrunnelse
+Vi har i dag ingen åpen standard som er rik nok for dataleveranser i vegprosjekter. Vegprosjekter inkluderer mange fagområder, og resulterer i data som blant annet skal leveres til FKB, DOK, NVDB og annet. Noe er allerede ivaretatt i SOSI Modellregister, og det er derfor naturlig å bygge videre på det standardiseringsarbeidet som allerede er gjort. Samtidig vil det være behov for elementer utover det som finnes i SOSI Modellregister i dag. OGC LandInfra vil være én relevant kilde for slike modellelementer. Andre fagområder i SOSI vil også være relevant kilde.
+## Resultat av prosjektet
+Det skal etableres produktspesifikasjoner for fasene 
+* Prosjektering 
+* Som bygget 
+* Leveranse til FKB
+* Leveranse til NVDB
+## Organisering
+Prosjektleder er Inger Hokstad, BA-nettverket. Prosjektet er et samarbeid mellom BA-nettverket, Statens vegvesen, Nye Veier, Kartverket.
+## Mer informasjon
+* Prosjektforslag
+* Prosjektbeskrivelse på Kartverket.no
