@@ -15,4 +15,4 @@ Prosjektleder er Inger Hokstad, BA-nettverket. Prosjektet er et samarbeid mellom
 * [Prosjektforslag](https://kartverket.no/globalassets/standard/standardiseringsprosjekter/forslag-til-nytt-prosjekt-standarder-sosi-vegkropp.pdf)
 * [Prosjektbeskrivelse på Kartverket.no](https://kartverket.no/geodataarbeid/Standarder/Vil-du-vare-med-a-pavirke/sosi-vegkropp)
 # Om denne Github-siden
-Hovedhensikten med siden er å tilgjengeliggjøre utviklet modell og å samhandle med utviklere som implementerer modellen i sine systemer. For detaljer, se egne wikier i menyen til høyre og data/informasjon under Code.
+Hovedhensikten med siden er å tilgjengeliggjøre utviklet UML-modell og å samhandle med utviklere som implementerer modellen i sine systemer. For detaljer, se egne wikier i menyen til høyre og data/informasjon under Code.
