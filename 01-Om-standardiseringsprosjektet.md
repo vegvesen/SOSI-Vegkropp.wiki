@@ -9,7 +9,6 @@ Det skal etableres produktspesifikasjoner for fasene  
 * Leveranse til NVDB 
 
 **Organisering**
-
 Prosjektleder er Inger Hokstad, BA-nettverket. Prosjektet er et samarbeid mellom BA-nettverket, Statens vegvesen, Nye Veier, Kartverket.
 
 **Mer informasjon**
