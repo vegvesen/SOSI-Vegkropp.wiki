@@ -12,5 +12,5 @@ Det skal etableres produktspesifikasjoner for fasene 
 ## Organisering
 Prosjektleder er Inger Hokstad, BA-nettverket. Prosjektet er et samarbeid mellom BA-nettverket, Statens vegvesen, Nye Veier, Kartverket.
 ## Mer informasjon
-* Prosjektforslag
-* Prosjektbeskrivelse på Kartverket.no
+* [Prosjektforslag](https://kartverket.no/globalassets/standard/standardiseringsprosjekter/forslag-til-nytt-prosjekt-standarder-sosi-vegkropp.pdf)
+* [Prosjektbeskrivelse på Kartverket.no](https://kartverket.no/geodataarbeid/Standarder/Vil-du-vare-med-a-pavirke/sosi-vegkropp)
