@@ -10,7 +10,7 @@ Det skal etableres produktspesifikasjoner for fasene:
 * Leveranse til FKB
 * Leveranse til NVDB
 ## Organisering
-Prosjektleder er Inger Hokstad, BA-nettverket. Prosjektet er et samarbeid mellom BA-nettverket, Statens vegvesen, Nye Veier, Kartverket.
+Prosjektleder er Inger Hokstad, BA-Nettverket. Prosjektet er et samarbeid mellom BA-nettverket, Statens vegvesen, Nye Veier, Bane NOR, Kartverket.
 ## Mer informasjon
 * [Prosjektforslag](https://kartverket.no/globalassets/standard/standardiseringsprosjekter/forslag-til-nytt-prosjekt-standarder-sosi-vegkropp.pdf)
 * [Prosjektbeskrivelse på Kartverket.no](https://kartverket.no/geodataarbeid/Standarder/Vil-du-vare-med-a-pavirke/sosi-vegkropp)
