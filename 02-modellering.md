@@ -1,4 +1,5 @@
 Her er videoserie som forklaringer modelleringen i prosjektet:
+
 SE forklaring av UML-modell for SOSI Vegkropp Episode 1 
 https://www.youtube.com/watch?v=x-IbAqB7nMw&t=394s
  
