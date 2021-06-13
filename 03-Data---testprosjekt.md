@@ -1,2 +1,2 @@
-Som del av prosjektet tilrettelegger vi data for et konkret byggeprosjekt. Vi har fått tilgang til å bruke data for et delprosjekt under E16-prosjektet på Jevnaker. Dette omfatter data for alle steg i byggeprosessen, fra grunnlagsdata til drifts- og vedlikeholdsdata. På denne måten kan datasettet brukes som testcase og vise proof of concept.
+Som del av prosjektet tilrettelegger vi data for et konkret byggeprosjekt. Vi har fått tilgang til å bruke data for et prosjekt Fv251 Hellefossen bru i Etnedal. Dette omfatter data for alle steg i byggeprosessen, fra grunnlagsdata til drifts- og vedlikeholdsdata. På denne måten kan datasettet brukes som testcase og vise proof of concept.
 Data kan lastes ned fra Code i dette repositoriet.
